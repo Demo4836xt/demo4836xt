@@ -1,10 +1,6 @@
 # 👋 Hola, soy demo4836xt, demo4836 o solo demo o el demon o demito para otros
 
 Soy creador digital, poeta, desarrollador independiente y mucho mas.
-
-Me interesa construir cosas reales: proyectos, ideas, herramientas y experiencias.
-Aprendo haciendo, equivocándome y mejorando cada día.
-
 ---
 
 ## Sobre mí
@@ -12,8 +8,6 @@ Aprendo haciendo, equivocándome y mejorando cada día.
 No lo se perooo.
 
 • soy Mexicano - introspectivo pero sociable si me sacas platica
-
-• tengo un cerebro metacognitivo (a veces se siente de la chingada -  buscalo si no lo entiendes)
 
 • Juegos favoritos:
 
